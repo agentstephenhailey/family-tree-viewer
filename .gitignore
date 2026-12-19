@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.vite/
+coverage/
+
+# Never commit archive contents or personal research files.
+data.js
+manifest.json
+*.ged
+*.GED
+FamilyTree/
+**/biography.md
+**/sources.md
+**/bio-docs/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.pdf
+*.JPG
+*.JPEG
+*.PNG
+*.PDF
