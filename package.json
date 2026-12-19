@@ -1,0 +1,20 @@
+{
+  "name": "family-tree-viewer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Zero-data, client-side family tree archive viewer for GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "verify": "node scripts/verify-browser.mjs"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.15.0",
+    "vite": "^6.3.5"
+  }
+}
